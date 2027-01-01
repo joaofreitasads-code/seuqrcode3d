@@ -315,7 +315,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
 /* ======= CONFIGURE AQUI ======= */
 const LINK_CHECKOUT = 'https://appdigitalhub.com.br/c/6D43966B';
 const PRECO = '37';         // preço exibido na página
-const LINK_RECUSA = '';     // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
+const LINK_RECUSA = 'https://descontoqrcode3d.vercel.app/';     // opcional: para onde vai quem clicar em "Não, obrigado" (vazio = esconde o link)
 /* ============================== */
 document.querySelectorAll('.pv').forEach(e=>e.textContent=PRECO);
 document.querySelectorAll('[data-nao]').forEach(a=>{if(LINK_RECUSA){a.href=LINK_RECUSA;a.hidden=false}});
